@@ -18,6 +18,6 @@ social: false # includes social icons at the bottom of the page
 ---
 I am a second-year master's student at Qiuzhen College of [Tsinghua University](https://www.tsinghua.edu.cn/en/), advised by [Prof. Gao Huang](https://gaohuang-net.github.io/) and working closely with [Dongchen Han](https://scholar.google.com/citations?user=wv3U3tkAAAAJ). I received my bachelor's degree with honor from the Mathematics Experimental Class at Qian Xuesen College, [Xi'an Jiaotong University](https://en.xjtu.edu.cn/). I also spent one semester at [UC Berkeley](https://www.berkeley.edu/) as an exchange student.
 
-My research primarily focuses on the architecture of foundation models, including Test-Time Training, Loop Transformer, and etc. I am also broadly interested in continual learning.
+My research primarily focuses on the architecture of foundation models, including Test-Time Training, Loop Transformer. I am also broadly interested in continual learning.
 
 [Google sholar](https://scholar.google.com/citations?user=pJXt9roAAAAJ&hl=en&oi=ao)/[Zhihu](https://www.zhihu.com/people/zhui-long-78-73)
