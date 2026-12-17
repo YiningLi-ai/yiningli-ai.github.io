@@ -157,6 +157,7 @@
     {% else %}
       {% capture entrytype %}{% endcapture %}
     {% endif %}
+    {% assign entrymonth = '' %}
     {% if entry.month %}
       {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
     {% endif %}
@@ -175,7 +176,7 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% assign year_text = entryyear | strip %}
-    {% if entry.month == nil and entrytype_text contains year_text %}
+    {% if entry.month == null and entrytype_text contains year_text %}
       {% assign entryyear = '' %}
     {% endif %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
@@ -359,7 +360,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 
