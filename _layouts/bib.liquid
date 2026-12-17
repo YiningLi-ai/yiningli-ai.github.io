@@ -176,7 +176,7 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% assign year_text = entryyear | strip %}
     {% if entry.month == nil and entrytype_text contains year_text %}
-      {% assign entryyear = "" %}
+      {% assign entryyear = '' %}
     {% endif %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
