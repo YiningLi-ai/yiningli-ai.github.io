@@ -20,4 +20,4 @@ I am a second-year master's student at Qiuzhen College of [Tsinghua University](
 
 My research primarily focuses on the architecture of foundation models, including Test-Time Training, Loop Transformer. I am also broadly interested in continual learning.
 
-[Google sholar](https://scholar.google.com/citations?user=pJXt9roAAAAJ&hl=en&oi=ao)/[Zhihu](https://www.zhihu.com/people/zhui-long-78-73)
+[Google sholar](https://scholar.google.com/citations?user=pJXt9roAAAAJ&hl=en&oi=ao) / [Xiaohongshu (26859298011)](https://www.xiaohongshu.com/search_result/?keyword=26859298011)
