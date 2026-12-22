@@ -22,11 +22,11 @@ My research primarily focuses on the architecture of foundation models, includin
 
 <p class="profile-links">
   <a href="https://scholar.google.com/citations?user=pJXt9roAAAAJ&amp;hl=en&amp;oi=ao">
-    <img src="/assets/icons/google-scholar.png" width="26" height="26" alt="">
+    <img src="/assets/icons/google-scholar.png" width="22" height="22" alt="">
     Google Scholar
   </a>
   <a href="https://www.xiaohongshu.com/user/profile/693bf273000000003900db72" title="小红书号 26859298011">
-    <img src="/assets/icons/xiaohongshu.png" width="26" height="26" alt="">
+    <img src="/assets/icons/xiaohongshu.png" width="22" height="22" alt="">
     Xiaohongshu
   </a>
 </p>
