@@ -7,6 +7,8 @@ subtitle:
 profile:
   align: right
   image: yiningli2026.JPG
+  image_width: 3712
+  image_height: 5568
   image_circular: false # crops the image to make it circular
   more_info: > 
    <p> li-yn25 AT mails.tsinghua.edu.cn</p>
@@ -22,11 +24,11 @@ My research primarily focuses on the architecture of foundation models, includin
 
 <p class="profile-links">
   <a href="https://scholar.google.com/citations?user=pJXt9roAAAAJ&amp;hl=en&amp;oi=ao">
-    <img src="/assets/icons/google-scholar.png" width="22" height="22" alt="">
+    <img src="/assets/icons/google-scholar.png" width="20" height="20" alt="">
     Google Scholar
   </a>
   <a href="https://www.xiaohongshu.com/user/profile/693bf273000000003900db72" title="小红书号 26859298011">
-    <img src="/assets/icons/xiaohongshu.png" width="22" height="22" alt="">
+    <img src="/assets/icons/xiaohongshu.png" width="20" height="20" alt="">
     Xiaohongshu
   </a>
 </p>
