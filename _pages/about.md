@@ -20,4 +20,13 @@ I am a second-year master's student at Qiuzhen College of [Tsinghua University](
 
 My research primarily focuses on the architecture of foundation models, including Test-Time Training, Loop Transformer. I am also broadly interested in continual learning.
 
-[Google sholar](https://scholar.google.com/citations?user=pJXt9roAAAAJ&hl=en&oi=ao) / [Xiaohongshu (26859298011)](https://www.xiaohongshu.com/search_result/?keyword=26859298011)
+<p class="profile-links">
+  <a href="https://scholar.google.com/citations?user=pJXt9roAAAAJ&amp;hl=en&amp;oi=ao">
+    <img src="{{ '/assets/icons/google-scholar.png' | relative_url }}" width="26" height="26" alt="">
+    Google Scholar
+  </a>
+  <a href="https://www.xiaohongshu.com/user/profile/693bf273000000003900db72" title="小红书号 26859298011">
+    <img src="{{ '/assets/icons/xiaohongshu.png' | relative_url }}" width="26" height="26" alt="">
+    Xiaohongshu
+  </a>
+</p>
